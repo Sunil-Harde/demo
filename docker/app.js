@@ -1,4 +1,5 @@
 console.log("sunil")
+<<<<<<< HEAD
 console.log("Harde")
 console.log("Harde")
 console.log("Harde")
@@ -6,3 +7,17 @@ console.log("Harde")
 console.log("Harde")
 console.log("Harde")
 console.log("Harde")
+=======
+console.log("sunil")
+console.log("sunil")
+console.log("sunil")
+console.log("sunil")
+console.log("sunil")
+console.log("sunil")
+console.log("sunil")
+console.log("sunil")
+console.log("sunil")
+console.log("sunil")
+console.log("sunil")
+console.log("sunil")
+>>>>>>> 102ab9ffc0d2c60e021d36c7f88e3810e26d08c2
